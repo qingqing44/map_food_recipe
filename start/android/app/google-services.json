@@ -1,0 +1,126 @@
+{
+  "project_info": {
+    "project_number": "493413081158",
+    "project_id": "food-recipe-4c1bb",
+    "storage_bucket": "food-recipe-4c1bb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:493413081158:android:f1e2dd4c7314ca298e6a47",
+        "android_client_info": {
+          "package_name": "com.example.favrite_food"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "493413081158-ehj4fla01ncnjckucsl7n14lcnvfm83p.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.favrite_food",
+            "certificate_hash": "cef31eddce0fe6c0d6cf0ff75ef4098438a1c59e"
+          }
+        },
+        {
+          "client_id": "493413081158-4atk08pp7emhk3s8102hfpoi4ppggfq1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBb79gcQu9UixdRmoQbEMGGESXSDwB9n5o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "493413081158-4atk08pp7emhk3s8102hfpoi4ppggfq1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "493413081158-cesmrign8rmnohoba6v5e9akqi29loua.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.favriteFood"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:493413081158:android:15d3e980a792baa78e6a47",
+        "android_client_info": {
+          "package_name": "com.example.firebase_auth_flutterfire_ui"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "493413081158-4atk08pp7emhk3s8102hfpoi4ppggfq1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBb79gcQu9UixdRmoQbEMGGESXSDwB9n5o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "493413081158-4atk08pp7emhk3s8102hfpoi4ppggfq1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "493413081158-cesmrign8rmnohoba6v5e9akqi29loua.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.favriteFood"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:493413081158:android:dad70ef122112c7f8e6a47",
+        "android_client_info": {
+          "package_name": "com.example.food_recipe"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "493413081158-4atk08pp7emhk3s8102hfpoi4ppggfq1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBb79gcQu9UixdRmoQbEMGGESXSDwB9n5o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "493413081158-4atk08pp7emhk3s8102hfpoi4ppggfq1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "493413081158-cesmrign8rmnohoba6v5e9akqi29loua.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.favriteFood"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
